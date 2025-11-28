@@ -1,1 +1,29 @@
-/* Start coding here */
+.header {
+  background: silver;
+  font-weight: bold;
+  color: darkblue;
+  padding: 30px;
+  font-size: 20px;
+  margin: -10px;
+}
+
+.container {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.nav {
+  background: slategray;
+  border: 5px solid darkblue;
+  padding: 20px;
+  height: 300px;
+  width: 450px;
+}
+
+.img {
+  background: silver;
+  height: 120px;
+  width: 350px;
+}
